@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+:root{
+    --color_one:#103178;
+    --color_two:#FFC800;
+    --color_background:#F0F2F5;
+    --color_text:#90C4F5;
+}
+*{
+    box-sizing: border-box;
+    padding:0px 0px;
+    margin: 0px;
+}
+body{
+    font-family: "Inria Serif", serif;
+}
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style-type: none;
+}
+
+.container{
+    width: 80%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
